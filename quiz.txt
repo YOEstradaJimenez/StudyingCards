@@ -1,0 +1,376 @@
+Consider a serial startup within a specialized structure (incubator, lab, accelerator, etc.). Mark the correct statements:
+The startup within this model remains fully owned by its creators.
+~Created within a structure whose main task is to create, test, and pilot startups.
+~The startup is incorporated into a legal entity either immediately or after successful testing.
+This model is more geared toward long-term work with the startup rather than its sale.
+
+If in a multi-sided platform, the increase of one group leads to increased attractiveness for other participants in that same group, this is called:
+Negative network effect
+Indirect network effect
+Reverse network effect
+~Direct network effect
+
+Creating a legal entity for a startup makes sense:
+After the startup idea appears
+~After the idea appears, and there's understanding of possible assets and shares
+Not before attracting investors
+Not before the startup enters the stock exchange
+
+A startup enterprise with high volatility in the following indicators:
+Revenue from sales
+Volume of product sales
+Cost of goods sold
+~All of the above indicators
+
+The period from the moment a startup idea arises to reaching break-even is called:
+Seed stage
+Investment stage
+Round A
+~Valley of death
+Early stage
+
+The following is not part of the 9 structural blocks of the business model canvas:
+Customer segments
+Value propositions
+Key partners
+~Key metrics
+
+Agile Manifesto principles include (select all correct):
+A working product is more important than customer satisfaction
+Processes and tools are more important than comprehensive documentation
+~Willingness to change is more important than following the original plan
+~Individuals and interactions are more important than following the original plan
+
+Crowdfunding types include:
+Interest-free basis
+~Mutually beneficial basis
+Based on crowdsourcing
+~Debt-based
+~Equity-based
+
+The formula for calculating the break-even point in physical units includes:
+Fixed, variable costs, and required investments to launch production
+Product price, full cost, and required investments
+~Fixed, variable costs, and product price
+Fixed, variable costs, price, and customer acquisition cost
+
+Elements present in the lean canvas but absent in the standard canvas:
+~Problem
+~Solution
+Key partners
+~Key metrics
+Cost structure
+Bootstrapping
+Customer segments
+~Unfair advantage
+
+A good key metric to assess startup success:
+Profit
+Revenue
+Profit growth rate
+~Number of repeat customer interactions
+
+Correct statement about project efficiency evaluation:
+Discount rate is inversely proportional to business risk
+Higher discount rate means higher business value
+~Net discounted income may be positive, yet the project may still be ineffective
+If WACC exceeds IRR, the project is attractive
+
+Difference between incubator and accelerator:
+Incubator provides consulting, accelerator does not
+Accelerator provides consulting, incubator does not
+~Accelerator helps startups with MVP grow faster; incubator helps turn ideas into MVP
+Incubator supports later-stage startups; accelerator supports seed-stage
+
+Startup activities most likely subject to specialized regulation:
+~Transport
+Microelectronics
+~Lending
+Education
+
+Eliminate the irrelevant business process evaluation criterion:
+Effectiveness – degree of result achievement
+Timeliness – speed of result achievement
+Cost – expenses to achieve result
+~Degree of process automation
+
+Eliminate the irrelevant requirement for process indicators:
+Consider data availability when developing indicators
+Indicators should be as objective as possible
+~Indicators must be used as key performance indicators
+Consider impact on employee behavior
+
+Formula for break-even point in physical units includes:
+Fixed, variable costs, and required investments to launch production
+Product price, full cost, and required investments
+~Fixed, variable costs, and product price
+Fixed, variable costs, price, and customer acquisition cost
+
+After incorporation of a startup, the following occurs (select multiple):
+Formalization of hiring new employees
+Reduced management costs
+Founder shares are fixed
+~All of the above
+
+Elements of startup support infrastructure in the narrow sense:
+~Entrepreneurship support funds
+Social networks
+~Business incubators
+~Business accelerators
+Hackathons
+~Technoparks
+Exhibitions and fairs
+Educational websites and portals
+~Special economic zones
+Friends and family
+
+Guerrilla marketing implies:
+Focus on most profitable market segments
+Flexible marketing approach in startups
+~Low-budget methods of product promotion
+Low-budget methods of fundraising
+
+"Average order value" belongs to the group:
+Profitability analysis
+Cost analysis
+~Order placement analysis
+Customer acquisition analysis
+
+Process-based management became dominant:
+In the last 20 years
+In the last 10 years
+~During the 20th century
+In the last 5 years
+
+Break-even point is used for:
+~Quick answer to whether the startup is profitable or not at current sales volumes
+Strategic profitability analysis
+Cost structure analysis
+Pricing analysis
+
+Levers for managing cash flow include:
+Demand for target product
+Business investment
+Product price
+~All of the above
+
+Reflected in cash flow from financial activities:
+~Equipment acquisition costs
+~R&D costs
+Sale of non-functional assets
+Receiving investment tax credit
+Receiving funds from venture investor
+
+Not part of initial startup valuation basis:
+Study of solvent demand
+Competitiveness analysis
+IP protection policy
+~Business value at stabilization
+
+Lean canvas elements include:
+~Cost structure
+Key activities
+~Customer segments
+~Value propositions
+Key resources
+Partner relationships
+~Key metrics
+Key partners
+
+Net present value becomes zero when discount rate equals:
+~Internal rate of return
+Return on equity
+Return on invested capital
+Weighted average cost of capital
+
+What belongs to startup support infrastructure:
+Entrepreneurship support funds
+Business incubators
+Business accelerators
+Technoparks
+Special economic zones
+~All of the above
+None of the above
+
+What clearly increases WACC, assuming tax shield:
+Increase in equity share
+~Increase in debt share
+Lower corporate tax rate
+No correct answer
+
+Disadvantages of developing a startup solely with own funds:
+Partial loss of decision-making autonomy
+Need to share business income
+Slower business growth
+~Requires time/resources to prepare funding applications
+
+Tools that help with bootstrapping:
+~Growth hacking
+~Guerrilla marketing
+Fundraising
+~Ability to find the right people
+~Time management
+
+Seed-stage investors often include:
+~Friends and family
+Corporate investors
+Business accelerators
+~Business angels
+
+Suitable seed-stage funding sources:
+~Incubator funds
+Private equity funds
+Bank loans without collateral
+Corporate investor funding
+~Crowdfunding
+~Friends and family
+IPO
+~Business angel investments
+
+Disadvantages of bank financing for startups:
+Doesn't separate personal and business finances
+~Often requires collateral
+Formal procedures and lack of flexibility
+Cannot be combined with other funding sources
+
+Factors that may alarm investors:
+~Poor use of previously raised funds
+~Too many team members
+Presence of other investors
+~Claiming no competitors exist
+
+Business model involving broad public participation in development:
+Two-sided
+Open business model
+~Crowdsourcing
+No frills
+Free product offering
+Crowdfunding
+Razor and blade
+Selling experiences
+Self-service
+
+Agreement on founder shares should be reached no later than:
+When the startup idea appears
+When the concept is formed
+When significant material/intangible contributions begin
+When the startup is deemed successful
+~No answer
+
+Main advantages of serial startup model within specialized structure:
+Startup operates in an environment with strong early-stage project expertise
+Startup receives guaranteed funding
+Builds connections with like-minded individuals
+~All of the above
+
+Least important element for successful startup launch:
+Finding optimal business model
+~Operating profitably from day one
+Showing dynamic sales growth
+Building customer loyalty
+
+Correct statements about WACC:
+WACC is used for discounting unleveraged cash flows
+~WACC is influenced by corporate tax rate
+To assess investment attractiveness, compare WACC with IRR
+All answers are correct
+All answers are incorrect
+
+Correct statements about net present value (NPV):
+NPV is a static efficiency metric
+~If NPV > 0, the project is considered effective
+NPV is independent of financing method
+No correct answers
+
+Feature of startup within corporate structure:
+~Isolation from parent company
+Inability to monitor effectively
+Reporting under corporate standards
+All of the above
+No answer
+
+Feature of stand-alone startup model:
+~Excessive founder control
+Complex corporate reporting
+No investment from partner company
+Improved management efficiency
+No answer
+
+Break-even formula for multi-product production:
+~Differs from single-product formula
+Same as single-product formula
+Calculated only in monetary terms
+Not calculated, as it's meaningless
+
+Formula for choosing economically viable process option includes:
+Variable costs and required investments
+~Fixed and variable costs for both compared process options
+Fixed costs and production volumes
+Fixed and variable costs plus investments
+
+“Long tail” business model implies:
+Free delivery of niche products to at least one customer segment
+Broad public participation in solution development
+Multiple customer groups interacting within the model
+~Creation of niche products for small customer groups
+
+Business angels are:
+~Special investors who fund high-risk startups hoping for future gains
+Private equity funds investing in seed-stage startups
+Crowdfunding investors offering non-repayable funds
+Incubators helping startups achieve growth hacking
+
+Profitability scenario: PI = 0.9, WACC = 18%, IRR = 17%. Is the startup attractive?
+Yes
+~No
+
+Key traits of the "FREE" business model:
+~Multiple customer groups interact, one receives free access
+At least one segment receives niche product
+Crowd participates freely in solution development
+~At least one segment receives product for free
+
+Grant support:
+~Provided by business angels on a non-repayable basis
+Only possible if startup has strong social impact
+Implies subsidizing bank interest rates
+Requires contract with future buyer
+
+What qualifies as an intangible asset?
+~Registered trademark
+Employee qualifications
+Founder's university diploma
+
+Seed-stage startup activities include:
+~Team formation
+MVP creation
+~Preliminary market research
+Stock issuance
+~Idea viability assessment
+
+If specialized regulation applies (e.g., finance or medicine), a startup may:
+Comply with the regulations
+Outsource regulated functions
+Relocate to a more lenient jurisdiction
+~All of the above
+
+Business model development tools:
+~Transferring models from other industries
+~Storytelling
+Budgeting
+Franchising
+~Combining multiple models
+~Prototyping
+
+Eliminate the incorrect statement:
+Cost analysis is a complex stage of process management
+~Switching process variants usually requires a full team change
+Process-oriented budgeting is useful when onboarding major clients
+Outsourcing decisions should follow cost analysis
+
+A startup enterprise with high volatility in the following indicators:
+Revenue from sales
+Volume of product sales
+Cost of goods sold
+~All of the above indicators
+

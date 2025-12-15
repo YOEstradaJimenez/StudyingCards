@@ -1,0 +1,10 @@
+﻿  StudyingCards.cpp
+C:\Users\octav\source\repos\StudyingCards\StudyingCards\StudyingCards.cpp(134,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\octav\source\repos\StudyingCards\StudyingCards\StudyingCards.cpp(245,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\octav\source\repos\StudyingCards\StudyingCards\StudyingCards.cpp(168,42): warning C4101: 'e': unreferenced local variable
+C:\Users\octav\source\repos\StudyingCards\StudyingCards\StudyingCards.cpp(171,38): warning C4101: 'e': unreferenced local variable
+C:\Users\octav\source\repos\StudyingCards\StudyingCards\StudyingCards.cpp(208,42): warning C4101: 'e': unreferenced local variable
+C:\Users\octav\source\repos\StudyingCards\StudyingCards\StudyingCards.cpp(211,38): warning C4101: 'e': unreferenced local variable
+  StudyingCards.vcxproj -> C:\Users\octav\source\repos\StudyingCards\x64\Debug\StudyingCards.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
